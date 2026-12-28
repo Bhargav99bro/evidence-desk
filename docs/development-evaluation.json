@@ -1,0 +1,191 @@
+{
+  "document_count": 6,
+  "passage_count": 30,
+  "questions": 22,
+  "answerable": 17,
+  "unanswerable": 5,
+  "bm25_recall_at_3": 1.0,
+  "hybrid_recall_at_3": 1.0,
+  "evidence_success": 1.0,
+  "abstention_accuracy": 1.0,
+  "correct_answerable": 17,
+  "correct_abstentions": 5,
+  "rows": [
+    {
+      "question": "What is the hotel reimbursement cap per night?",
+      "expected": "Travel and expenses.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How much is meal reimbursement per day?",
+      "expected": "Travel and expenses.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When must expense claims be submitted?",
+      "expected": "Travel and expenses.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How many days per week can employees work remotely?",
+      "expected": "Remote work.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What are remote workers' core collaboration hours?",
+      "expected": "Remote work.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When should remote work requests be entered?",
+      "expected": "Remote work.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is the minimum password length?",
+      "expected": "Security handbook.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When must a lost device be reported?",
+      "expected": "Security handbook.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How should suspected phishing emails be reported?",
+      "expected": "Security handbook.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How many days of annual paid leave are granted?",
+      "expected": "Leave policy.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How many unused annual leave days may carry forward?",
+      "expected": "Leave policy.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What sick leave entitlement is provided?",
+      "expected": "Leave policy.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When is mandatory information security training due for new employees?",
+      "expected": "Onboarding guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When should new employee equipment requests be submitted?",
+      "expected": "Onboarding guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is the procurement approval threshold?",
+      "expected": "Procurement guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When are vendor invoices paid after Finance approves?",
+      "expected": "Procurement guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How long must procurement records be retained?",
+      "expected": "Procurement guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is the company cafeteria menu today?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "Who is the founder of the organization?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "What is the stock price of the organization?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "What is the weather forecast for tomorrow?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "How to install a printer driver?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    }
+  ]
+}

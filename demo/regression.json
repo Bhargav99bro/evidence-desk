@@ -1,0 +1,10 @@
+[
+ {"question":"What approval is required for working from another country?","source":"Remote work.md","contains":"HR and Information Security"},
+ {"question":"How many days of bereavement leave are available?","source":"Leave policy.md","contains":"three working days"},
+ {"question":"How often is access to production databases reviewed?","source":"Security handbook.md","contains":"90 days"},
+ {"question":"Who approves purchases above INR 25,000?","source":"Procurement guide.md","contains":"Finance approval"},
+ {"question":"What is the refund policy for train tickets?","source":null,"contains":null},
+ {"question":"How many employees can work remotely?","source":null,"contains":null},
+ {"question":"How many annual leave days are granted to contractors?","source":null,"contains":null},
+ {"question":"What is the reimbursement limit for international hotels?","source":null,"contains":null}
+]

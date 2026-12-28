@@ -1,0 +1,79 @@
+{
+  "document_count": 6,
+  "passage_count": 30,
+  "questions": 8,
+  "answerable": 4,
+  "unanswerable": 4,
+  "bm25_recall_at_3": 1.0,
+  "hybrid_recall_at_3": 1.0,
+  "evidence_success": 0.75,
+  "abstention_accuracy": 0.75,
+  "correct_answerable": 3,
+  "correct_abstentions": 3,
+  "rows": [
+    {
+      "question": "What approval is required for working from another country?",
+      "expected": "Remote work.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How many days of bereavement leave are available?",
+      "expected": "Leave policy.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How often is access to production databases reviewed?",
+      "expected": "Security handbook.md",
+      "pass": false,
+      "status": "abstained",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "Who approves purchases above INR 25,000?",
+      "expected": "Procurement guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is the refund policy for train tickets?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "How many employees can work remotely?",
+      "expected": "Abstain",
+      "pass": false,
+      "status": "evidence_found",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "How many annual leave days are granted to contractors?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "What is the reimbursement limit for international hotels?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    }
+  ]
+}

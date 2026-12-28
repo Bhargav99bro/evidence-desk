@@ -1,0 +1,11 @@
+[
+ {"question":"What is the daily allowance for meals on a work trip?","source":"Travel and expenses.md","contains":"900"},
+ {"question":"How far in advance do I request annual leave of five working days?","source":"Leave policy.md","contains":"14 calendar days"},
+ {"question":"What is required before connecting to internal services outside the office?","source":"Remote work.md","contains":"VPN"},
+ {"question":"How much time before expiration should software renewal requests be submitted?","source":"Procurement guide.md","contains":"30 calendar days"},
+ {"question":"How do I verify bank details as a new employee?","source":"Onboarding guide.md","contains":"payroll portal"},
+ {"question":"Who must approve production database access?","source":null,"contains":null},
+ {"question":"What is the insurance deductible for vehicle damage?","source":null,"contains":null},
+ {"question":"Can I book business class airfare overseas?","source":null,"contains":null},
+ {"question":"How many days is maternity leave?","source":null,"contains":null}
+]

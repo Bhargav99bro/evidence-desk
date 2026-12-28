@@ -1,0 +1,87 @@
+{
+  "document_count": 6,
+  "passage_count": 30,
+  "questions": 9,
+  "answerable": 5,
+  "unanswerable": 4,
+  "bm25_recall_at_3": 1.0,
+  "hybrid_recall_at_3": 1.0,
+  "evidence_success": 1.0,
+  "abstention_accuracy": 1.0,
+  "correct_answerable": 5,
+  "correct_abstentions": 4,
+  "rows": [
+    {
+      "question": "What is the daily allowance for meals on a work trip?",
+      "expected": "Travel and expenses.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How far in advance do I request annual leave of five working days?",
+      "expected": "Leave policy.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is required before connecting to internal services outside the office?",
+      "expected": "Remote work.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How much time before expiration should software renewal requests be submitted?",
+      "expected": "Procurement guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How do I verify bank details as a new employee?",
+      "expected": "Onboarding guide.md",
+      "pass": true,
+      "status": "evidence_found",
+      "bm25_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "Who must approve production database access?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "What is the insurance deductible for vehicle damage?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "Can I book business class airfare overseas?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "How many days is maternity leave?",
+      "expected": "Abstain",
+      "pass": true,
+      "status": "abstained",
+      "bm25_hit": null,
+      "hybrid_hit": null
+    }
+  ]
+}

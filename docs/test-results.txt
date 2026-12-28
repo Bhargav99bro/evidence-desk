@@ -1,0 +1,34 @@
+test_alias (test_engine.EvidenceTests.test_alias) ... ok
+test_demo_documents (test_engine.EvidenceTests.test_demo_documents) ... ok
+test_document_injection_is_text (test_engine.EvidenceTests.test_document_injection_is_text) ... ok
+test_empty_file (test_engine.EvidenceTests.test_empty_file) ... ok
+test_empty_query (test_engine.EvidenceTests.test_empty_query) ... ok
+test_evaluation (test_engine.EvidenceTests.test_evaluation) ... ok
+test_exact_source (test_engine.EvidenceTests.test_exact_source) ... ok
+test_file_limit (test_engine.EvidenceTests.test_file_limit) ... ok
+test_implicit_actor (test_engine.EvidenceTests.test_implicit_actor) ... ok
+test_invalid_file (test_engine.EvidenceTests.test_invalid_file) ... ok
+test_long_query (test_engine.EvidenceTests.test_long_query) ... ok
+test_model_choice_exact (test_engine.EvidenceTests.test_model_choice_exact) ... ok
+test_model_empty_abstains (test_engine.EvidenceTests.test_model_empty_abstains) ... ok
+test_model_fallback (test_engine.EvidenceTests.test_model_fallback) ... ok
+test_model_freeform_rejected (test_engine.EvidenceTests.test_model_freeform_rejected) ... ok
+test_pdf_filename_sanitized (test_engine.EvidenceTests.test_pdf_filename_sanitized) ... ok
+test_private_corpus (test_engine.EvidenceTests.test_private_corpus) ... ok
+test_select_unknown (test_engine.EvidenceTests.test_select_unknown) ... ok
+test_select_valid (test_engine.EvidenceTests.test_select_valid) ... ok
+test_stable_ids (test_engine.EvidenceTests.test_stable_ids) ... ok
+test_unknown (test_engine.EvidenceTests.test_unknown) ... ok
+test_unknown_qualifier (test_engine.EvidenceTests.test_unknown_qualifier) ... ok
+test_ask (test_server.ApiTests.test_ask) ... ok
+test_bad_host (test_server.ApiTests.test_bad_host) ... ok
+test_cross_origin (test_server.ApiTests.test_cross_origin) ... ok
+test_homepage (test_server.ApiTests.test_homepage) ... ok
+test_info (test_server.ApiTests.test_info) ... ok
+test_invalid_upload (test_server.ApiTests.test_invalid_upload) ... ok
+test_upload_replaces_demo (test_server.ApiTests.test_upload_replaces_demo) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.899s
+
+OK
